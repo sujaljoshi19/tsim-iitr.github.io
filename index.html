@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TSim Lab, IIT Roorkee</title>
+  <meta name="description" content="TSim Lab is a transport research lab in the Department of Civil Engineering, IIT Roorkee, working on transport simulation, traffic data and intelligent transportation systems.">
+  <link rel="icon" href="assets/iitr-logo.jpg">
+  <style>
+    :root {
+      --bg: #f6f7f9; --surface: #ffffff; --text: #17202b; --muted: #5b6776;
+      --border: #dde2e8; --accent: #0b5c7a; --accent-text: #ffffff; --accent-soft: #e3f0f5;
+      --radius: 8px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #11161c; --surface: #1a212a; --text: #e7ecf2; --muted: #9aa7b6;
+        --border: #2c3642; --accent: #5fb8d6; --accent-text: #08222c; --accent-soft: #17323d;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    a { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+
+    header { background: var(--surface); border-bottom: 1px solid var(--border); }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 14px; padding-bottom: 14px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.1rem; color: var(--text); text-decoration: none; }
+    .brand img { width: 48px; height: 48px; border-radius: 50%; background: #fff; }
+    .brand small { display: block; font-weight: 400; font-size: 0.8rem; color: var(--muted); }
+    nav { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+    nav a { text-decoration: none; font-weight: 500; }
+
+    .hero { background: var(--accent-soft); border-bottom: 1px solid var(--border); padding: 52px 0 44px; }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.15; }
+    .hero p { margin: 0 0 10px; max-width: 62ch; font-size: 1.08rem; color: var(--muted); }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: var(--radius); background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; }
+    .btn.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+
+    section { padding-top: 44px; }
+    h2 { margin: 0 0 6px; font-size: 1.4rem; }
+    .sub { margin: 0 0 18px; color: var(--muted); max-width: 65ch; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; padding: 0; margin: 0; list-style: none; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px; }
+    .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0 0 10px; color: var(--muted); font-size: 0.95rem; }
+    .card .links { font-size: 0.9rem; }
+    .card .links a { display: inline-block; margin-right: 12px; }
+    .areas { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; list-style: none; }
+    .areas li { padding: 7px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); font-weight: 500; font-size: 0.95rem; }
+    dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 20px; margin: 0; }
+    dt { color: var(--muted); }
+    dd { margin: 0; overflow-wrap: anywhere; }
+
+    footer { margin-top: 52px; padding: 24px 0 40px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top">
+        <img src="assets/iitr-logo.jpg" alt="Indian Institute of Technology Roorkee" width="48" height="48">
+        <span>TSim Lab<small>Department of Civil Engineering, IIT Roorkee</small></span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#work">What we do</a>
+        <a href="#research">Research areas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div class="wrap">
+        <h1>TSim Lab, IIT Roorkee</h1>
+        <p>TSim Lab is a transport research lab in the Transportation Engineering Group, Department of Civil Engineering, Indian Institute of Technology Roorkee. It is led by Dr. Amit Agarwal.</p>
+        <p>We study how people and vehicles move through Indian cities, using simulation, field data and sensing, and we publish software and data from that work.</p>
+        <div class="btn-row">
+          <a class="btn" href="https://github.com/tsim-iitr">Our code on GitHub</a>
+          <a class="btn secondary" href="https://faculty.iitr.ac.in/~amitfce/">Projects, publications and team</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <section id="work">
+        <h2>What we do</h2>
+        <p class="sub">The main lines of work, with links to the code or project details for each.</p>
+        <ul class="grid">
+          <li class="card">
+            <h3>Agent-based transport simulation</h3>
+            <p>Models and scenarios of Indian cities built on MATSim (Multi-Agent Transport Simulation).</p>
+            <div class="links">
+              <a href="https://github.com/tsim-iitr/matsim-iitr">matsim-iitr</a>
+              <a href="https://github.com/tsim-iitr/matsim-Indian-scenarios">matsim-Indian-scenarios</a>
+            </div>
+          </li>
+          <li class="card">
+            <h3>Traffic data collection</h3>
+            <p>Datasets and computer-vision methods for collecting traffic data.</p>
+            <div class="links">
+              <a href="https://github.com/tsim-iitr/ITD-Indian-traffic-dataset">ITD-Indian-traffic-dataset</a>
+              <a href="https://github.com/tsim-iitr/Computer-Vision-for-traffic-data-collection">Computer-Vision-for-traffic-data-collection</a>
+              <a href="https://github.com/tsim-iitr/Traffic-Eye">Traffic-Eye</a>
+            </div>
+          </li>
+          <li class="card">
+            <h3>Traffic surveys as a service</h3>
+            <p>TSaaS, a web platform for traffic surveys.</p>
+            <div class="links">
+              <a href="https://github.com/tsim-iitr/tsaas-frontend">tsaas-frontend</a>
+              <a href="https://github.com/tsim-iitr/tsaas-backend">tsaas-backend</a>
+              <a href="https://github.com/tsim-iitr/tsaas-dashboard">tsaas-dashboard</a>
+            </div>
+          </li>
+          <li class="card">
+            <h3>Routing with congestion and emissions</h3>
+            <p>Routing and travel-cost tools that take congestion and emissions into account.</p>
+            <div class="links">
+              <a href="https://github.com/tsim-iitr/congestion-emission-routing-system">congestion-emission-routing-system</a>
+              <a href="https://github.com/tsim-iitr/Travel-Cost-API">Travel-Cost-API</a>
+            </div>
+          </li>
+          <li class="card">
+            <h3>Sensing for crowds and passengers</h3>
+            <p>CrowdEye, a wireless embedded computer-vision system for crowd alert and management, and a wireless real-time passenger counting system for public transport.</p>
+            <div class="links">
+              <a href="https://faculty.iitr.ac.in/~amitfce/">Research projects</a>
+            </div>
+          </li>
+          <li class="card">
+            <h3>Air pollution and travel</h3>
+            <p>Measuring travellers' exposure to air pollution and bringing air quality information into travel choices.</p>
+            <div class="links">
+              <a href="https://faculty.iitr.ac.in/~amitfce/">Research projects</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="research">
+        <h2>Research areas</h2>
+        <p class="sub">Projects and publications in each area are listed on the <a href="https://faculty.iitr.ac.in/~amitfce/">lab's detailed page</a>.</p>
+        <ul class="areas">
+          <li>Intelligent transportation systems</li>
+          <li>Public transport</li>
+          <li>Air pollution exposure</li>
+          <li>Active mobility</li>
+          <li>Travel demand modelling</li>
+          <li>Multi-agent transport simulation</li>
+          <li>Shared mobility</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p class="sub">For collaboration, data and openings in the lab.</p>
+        <div class="card">
+          <dl>
+            <dt>Lab head</dt>
+            <dd>Dr. Amit Agarwal, Associate Professor, Department of Civil Engineering</dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:amitfce@iitr.ac.in">amitfce@iitr.ac.in</a>, <a href="mailto:amit.agarwal@ce.iitr.ac.in">amit.agarwal@ce.iitr.ac.in</a></dd>
+            <dt>Phone</dt>
+            <dd>+91 1332 28 5441</dd>
+            <dt>Address</dt>
+            <dd>Room No. 320 A-B, Department of Civil Engineering, IIT Roorkee, Roorkee 247667, Uttarakhand, India</dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/tsim-iitr">github.com/tsim-iitr</a></dd>
+          </dl>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">TSim Lab, Department of Civil Engineering, Indian Institute of Technology Roorkee</div>
+  </footer>
+</body>
+</html>
